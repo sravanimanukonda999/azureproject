@@ -1,0 +1,16 @@
+{
+	"name": "dfactorysravaniazureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b43ea418-3f97-42e8-80c9-c2100932f95d",
+		"tenantId": "a320cfb1-49eb-46ac-a27d-757ba394d10a"
+	}
+}
